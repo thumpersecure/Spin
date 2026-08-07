@@ -50,7 +50,7 @@
   "devDependencies": {
     "@eslint/js": "^9.39.2",
     "@sveltejs/vite-plugin-svelte": "^6.2.4",
-    "electron": "^40.0.0",
+    "electron": "^43.3.0",
     "electron-builder": "^26.4.0",
     "eslint": "^9.39.2",
     "eslint-config-prettier": "^10.1.8",
@@ -64,7 +64,8 @@
     "electron-store": "^8.2.0"
   },
   "overrides": {
-    "tar": "^6.2.1"
+    "tar": "^7.5.22",
+    "ip-address": "^10.4.0"
   },
   "build": {
     "appId": "com.constantine.browser",
