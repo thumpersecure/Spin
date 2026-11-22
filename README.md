@@ -597,3 +597,5 @@ MIT License - See [LICENSE](LICENSE) for details.
 [Report Issue](https://github.com/thumpersecure/Spin/issues) | [Releases](https://github.com/thumpersecure/Spin/releases)
 
 </div>
+
+Made by [justinhorn.pro](https://justinhorn.pro)
