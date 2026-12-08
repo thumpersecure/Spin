@@ -142,7 +142,7 @@ const OSINT_FRAMEWORK_BOOKMARKS = {
     { name: 'URLhaus', url: 'https://urlhaus.abuse.ch/', description: 'Malicious URL database' },
     { name: 'AlienVault OTX', url: 'https://otx.alienvault.com/', description: 'Open threat exchange' },
     { name: 'GreyNoise', url: 'https://www.greynoise.io/', description: 'Internet noise analysis' },
-    { name: 'ThreatCrowd', url: 'https://threatcrowd.org/', description: 'Threat intelligence' },
+    { name: 'NetAPI', url: 'https://netapi.com/lookup-domain/', description: 'Domain and IP lookup, compromised status' },
     { name: 'Pulsedive', url: 'https://pulsedive.com/', description: 'Threat intelligence' },
     { name: 'AbuseIPDB', url: 'https://www.abuseipdb.com/', description: 'IP abuse database' },
     { name: 'ThreatMiner', url: 'https://www.threatminer.org/', description: 'Threat intelligence portal' }
