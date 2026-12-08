@@ -434,6 +434,11 @@ pub async fn analyze_domain(domain: String) -> OsintResult<DomainAnalysis> {
             description: "Security analysis".to_string(),
         },
         SearchQuery {
+            platform: "NetAPI".to_string(),
+            url: format!("https://netapi.com/lookup-domain/{}/", domain),
+            description: "Registration, DNS, hosting and threat status".to_string(),
+        },
+        SearchQuery {
             platform: "DNSDumpster".to_string(),
             url: format!("https://dnsdumpster.com/?search={}", domain),
             description: "DNS recon".to_string(),
