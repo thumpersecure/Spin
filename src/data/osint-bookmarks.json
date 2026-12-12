@@ -14,7 +14,7 @@
         { "name": "WhatsMyName", "url": "https://whatsmyname.app/", "description": "Username enumeration" },
         { "name": "Sherlock", "url": "https://github.com/sherlock-project/sherlock", "description": "Hunt down social media accounts" },
         { "name": "Maigret", "url": "https://github.com/soxoj/maigret", "description": "Collect person info by username" },
-        { "name": "UserSearch.org", "url": "https://usersearch.org/", "description": "Find anyone online" }
+        { "name": "UserSearch.com", "url": "https://usersearch.com/", "description": "Username, email and phone research; limited free searches and paid premium data" }
       ]
     },
 
